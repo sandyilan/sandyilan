@@ -2,4 +2,4 @@
 
 **Forward Deployment Engineer**
 
-I build Solana projects in Rust and audit smart contracts written in Rust and Solidity. My work spans on-chain development, smart contract security, and threat modeling for DeFi protocols and cross-chain bridges.
+I work at the intersection of engineering and customer problems, turning ambiguous requirements into production-ready systems. My work spans systems engineering protocols, on-chain programs, storage engines, agentic pipelines, and distributed systems.
